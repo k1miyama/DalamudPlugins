@@ -1,52 +1,52 @@
 [
-    {
-        "Author":  "Aki",
-        "Name":  "Treasure Pilot",
-        "InternalName":  "TreasurePilot",
-        "AssemblyVersion":  "0.10.9.0",
-        "Description":  "Automate treasure hunts for you. Requires some setup.",
-        "ApplicableVersion":  "any",
-        "Tags":  [
-                     "treasure",
-                     "maps",
-                     "automation"
-                 ],
-        "DalamudApiLevel":  15,
-        "LoadRequiredState":  0,
-        "LoadSync":  false,
-        "CanUnloadAsync":  false,
-        "LoadPriority":  0,
-        "Punchline":  "Automate treasure hunts for you.",
-        "AcceptsFeedback":  true,
-        "RepoUrl":  "https://github.com/k1miyama/DalamudPlugins",
-        "IconUrl":  "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/TreasurePilot/icon.png",
-        "DownloadLinkInstall":  "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/TreasurePilot/latest.zip",
-        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/TreasurePilot/latest.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/TreasurePilot/latest.zip",
-        "IsHide":  false,
-        "IsTestingExclusive":  false,
-        "LastUpdate":  1792144956
-    },
-    {
-        "Author": "Paissa Heavy Industries (TC port)",
-        "Name": "Lemegeton TC",
-        "InternalName": "Lemegeton",
-        "AssemblyVersion": "1.0.7.602",
-        "Description": "台服 Lemegeton (API 13)",
-        "Punchline": "台服 Lemegeton (API 13)",
-        "ApplicableVersion": "2026.11.05.0000.0000",
-        "DalamudApiLevel": 13,
-        "RepoUrl": "https://github.com/y1chu/Lemegeton-TC",
-        "Tags": [
-            "副本",
-            "台服",
-            "自動標記"
-        ],
-        "DownloadLinkInstall": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/Lemegeton/latest.zip",
-        "DownloadLinkUpdate": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/Lemegeton/latest.zip",
-        "DownloadLinkTesting": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/Lemegeton/latest.zip",
-        "IsHide": false,
-        "IsTestingExclusive": false,
-        "LastUpdate": 1795145086
-    }
+  {
+    "Author": "Aki",
+    "Name": "Treasure Pilot",
+    "InternalName": "TreasurePilot",
+    "AssemblyVersion": "0.10.10.0",
+    "Description": "Automate treasure hunts for you. Requires some setup.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "treasure",
+      "maps",
+      "automation"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Automate treasure hunts for you.",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/k1miyama/DalamudPlugins",
+    "IconUrl": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/TreasurePilot/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/TreasurePilot/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/TreasurePilot/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/TreasurePilot/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1795669021
+  },
+  {
+    "Author": "Paissa Heavy Industries (TC port)",
+    "Name": "Lemegeton TC",
+    "InternalName": "Lemegeton",
+    "AssemblyVersion": "1.0.7.602",
+    "Description": "台服 Lemegeton (API 13)",
+    "Punchline": "台服 Lemegeton (API 13)",
+    "ApplicableVersion": "2026.11.05.0000.0000",
+    "DalamudApiLevel": 13,
+    "RepoUrl": "https://github.com/y1chu/Lemegeton-TC",
+    "Tags": [
+      "副本",
+      "台服",
+      "自動標記"
+    ],
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/Lemegeton/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/Lemegeton/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/Lemegeton/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1795145086
+  }
 ]
