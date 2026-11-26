@@ -3,7 +3,7 @@
     "Author": "Aki",
     "Name": "Treasure Pilot",
     "InternalName": "TreasurePilot",
-    "AssemblyVersion": "0.10.10.0",
+    "AssemblyVersion": "0.10.11.0",
     "Description": "Automate treasure hunts for you. Requires some setup.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -25,7 +25,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/TreasurePilot/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1795669021
+    "LastUpdate": 1795671746
   },
   {
     "Author": "Paissa Heavy Industries (TC port)",
