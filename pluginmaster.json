@@ -48,5 +48,31 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": 1795145086
+  },
+  {
+    "Author": "Aki",
+    "Name": "Verminion Pilot",
+    "InternalName": "VerminionPilot",
+    "AssemblyVersion": "0.46.0.0",
+    "Description": "Get your Clockwork Twintania!",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "verminion"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Run Verminion Challenges. Get your Clockwork Twintania!",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/k1miyama/DalamudPlugins",
+    "IconUrl": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/VerminionPilot/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/VerminionPilot/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/VerminionPilot/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/VerminionPilot/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1796050558
   }
 ]
