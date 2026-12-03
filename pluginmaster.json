@@ -74,5 +74,40 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": 1796061821
+  },
+  {
+    "Author": "Anomek",
+    "Name": "AnoMech TC",
+    "InternalName": "AnoMech",
+    "AssemblyVersion": "0.5.2.2",
+    "Description": "Spawns fake party members and bosses client-side so you can practice raid mechanics without a full party.",
+    "ApplicableVersion": "2026.11.05.0000.0000",
+    "RepoUrl": "https://github.com/y1chu/AnoMech-TC",
+    "Tags": [
+      "top",
+      "umad",
+      "dmu",
+      "kefka",
+      "omega",
+      "protocol",
+      "ultimate",
+      "practice",
+      "simulator"
+    ],
+    "DalamudApiLevel": 13,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": true,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/anomek/AnoMech/master/images/icon.png",
+    "Punchline": "Another FFXIV mechanics simulator. Go to an inn and start practice.",
+    "AcceptsFeedback": true,
+    "MinimumDalamudVersion": "13.0.0.16",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/AnoMech/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/AnoMech/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/AnoMech/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1796217517
   }
 ]
