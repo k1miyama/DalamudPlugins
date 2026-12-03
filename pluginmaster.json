@@ -53,7 +53,7 @@
     "Author": "Aki",
     "Name": "Verminion Pilot",
     "InternalName": "VerminionPilot",
-    "AssemblyVersion": "0.46.3.0",
+    "AssemblyVersion": "0.46.4.0",
     "Description": "Get your Clockwork Twintania!",
     "ApplicableVersion": "any",
     "Tags": [
@@ -73,7 +73,7 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/VerminionPilot/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796061821
+    "LastUpdate": 1796279852
   },
   {
     "Author": "Anomek",
