@@ -31,7 +31,7 @@
     "Author": "Paissa Heavy Industries (TC port)",
     "Name": "Lemegeton TC",
     "InternalName": "Lemegeton",
-    "AssemblyVersion": "1.0.7.603",
+    "AssemblyVersion": "1.0.7.604",
     "Description": "台服 Lemegeton (API 13)",
     "Punchline": "台服 Lemegeton (API 13)",
     "ApplicableVersion": "2026.11.05.0000.0000",
@@ -47,8 +47,8 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/k1miyama/DalamudPlugins/main/plugins/Lemegeton/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796496665,
-    "Changelog": "診斷版：修正疑難排解檔案的來源，加入封包接收計數，協助查明無法讀取遊戲資料的原因。"
+    "LastUpdate": 1796498194,
+    "Changelog": "「啟用自動標記」只負責開關功能；是否使用本機標記由各項設定決定。危險區域保護仍會強制使用本機標記。"
   },
   {
     "Author": "Aki",
